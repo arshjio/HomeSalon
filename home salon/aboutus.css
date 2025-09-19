@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+      -webkit-tap-highlight-color: transparent; /* Chrome, Safari, Android */
+
+}
+body{
+    background-color: #F1FAEE;
+}
+
+.cont {
+  position: relative; /* stacking context for children */
+  width: 100%;
+  height: auto;       /* make sure container wraps content */
+  margin-bottom: 40%;
+  margin-top: 20%;
+}
+
+/* Top div (nav-bar) on top */
+.nav-bar {
+  height: 240px;
+  width: 90%;
+  margin: 5% auto;
+  border-radius: 30px;
+  position: relative; /* relative is enough here */
+  z-index: 2;         /* ensures it stays on top */
+  background-color: #2A313E; /* optional: for visibility */
+  top: -160px;
+}
+
+/* Background image div behind */
+.img1 {
+  width: 100%;
+  height: 30vh;
+  background: url('about.img/img1.png') center/cover no-repeat;
+  border: 3px solid #2A313E;
+  position: absolute;  /* absolutely position inside container */
+  top: 0;              /* align to top */
+  left: 0;
+  z-index: 1;          /* behind nav-bar */
+}
+
+
+.img2 {
+    width: 90%;
+    height: 35vh;
+    background: url('about.img/img2.png');
+    background-size: cover;
+    border: 5px solid #2A313E;
+    margin-left: 4%;
+}.img3 {
+    width: 90%;
+    height: 35vh;
+    background: url('about.img/img3.png');
+    background-size: cover;
+    border: 5px solid #2A313E;
+    margin-left: 4%;
+}
+
+
+.about-h1{
+    margin-left: 28%;
+    font-size: 32px;
+    margin-top: 12%;
+    margin-bottom: 8%;
+}
+
+.p1{
+    font-size: 12px;
+    padding-left: 2%;
+    padding-right: 1%;
+}
+.list{
+    padding-left: 5%;
+    padding-right: 1%;
+    font-size: 12px;
+}

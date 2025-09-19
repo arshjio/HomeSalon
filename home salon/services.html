@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="services.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>services page</title>
+</head>
+<body>
+    <div class="nav-bar">
+        <div class="logo"></div>
+        <div class="menu-btn"><i id="menu-icon" class="fa-solid fa-ellipsis"></i></div>
+        </div>
+        <div class="side-bar">         
+            <span id="closeBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></span>
+            <ul class="menu-list">
+            <li id="home">Home</li>
+            <li id="about">About Us</li>
+            <li id="services">Services</li>
+            <li id="contact">Contact Us</li>
+            </ul>
+            <span id="reserveNow" class="reserve-now">Reserve Now >> </span>
+            <div class="social">
+                <i id="fbLogo" class=" fb fa-brands fa-square-facebook"></i>
+                <i id="instaLogo" class=" insta fa-brands fa-square-instagram"></i>
+            </div>      
+        </div>
+        <section id="services-wrapper">
+            <div class="head1">
+                <h1 class="h1">✨ Our Services ✨</h1>
+            </div>
+            <div class="wrapper">
+                    <div class="content" id="box1">
+                        <div class="box-img1"></div>
+                        <p>Haircuts</p>
+                    </div>                    
+                    <div class="content" id="box2">
+                        <div class="box-img2"></div>
+                        <p>Hair Blow Dry
+</p>
+                    </div>
+                    <div class="content" id="box3">
+                        <div class="box-img3"></div>
+                        <p>Coloring</p>
+                    </div>
+                    <div class="content" id="box4">
+                        <div class="box-img4"></div>
+                        <p>Hair Spa</p>
+                    </div>
+                    <div class="content" id="box5">
+                        <div class="box-img5"></div>
+                        <p>Keratin</p>
+                    </div>
+                    <div class="content" id="box6">
+                        <div class="box-img6"></div>
+                        <p>Facials</p>
+                    </div>
+                    <div class="content" id="box7">
+                        <div class="box-img7"></div>
+                        <p>De-tan</p>
+                    </div>
+                    <div class="content" id="box8">
+                        <div class="box-img8"></div>
+                        <p>Threading & Waxing
+</p>
+                    </div>
+                    <div class="content" id="box9">
+                        <div class="box-img9"></div>
+                        <p>Massage
+</p>
+                    </div>
+            </div>
+        </section>
+        <section class="services-headbox">
+            <div class="heading2">
+                <div class="head2">
+                <h1 class="h2">Crafted Services - Designed for You</h1>
+            </div>
+            </div>
+        </section>
+        <section class="services-cont">
+            <div class="cont">
+                <br>
+  <h3>Crafted with care, designed to make you feel confident and beautiful.</h3>
+  <br>
+
+  <!-- Hair Care -->
+  <h3>✂️ Hair Care</h3>
+  
+  <h4 id="haircut">Haircuts (Men & Women)</h4>
+  <p>A haircut isn’t just about shorter hair – it’s about shaping your personality. Whether trendy, classic, or bold, we craft a look that feels truly <em>you</em>.</p>
+
+  <h4 id="blowdry">Hair Styling & Blow Dry</h4>
+  <p>From casual everyday elegance to red-carpet glam, our styling adds the final touch. Because sometimes, the way your hair falls changes the way the world sees you.</p>
+
+  <h4 id="color">Hair Coloring & Highlights</h4>
+  <p>Your mood has colors – so should your hair. Brighten your look, add depth, and let every strand tell a new story.</p>
+
+  <h4 id="spa">Hair Spa / Treatments</h4>
+  <p>Your hair works hard every day – it deserves some pampering. Deep hydration and nourishment restore softness, shine, and life.</p>
+
+  <h4 id="keratin">Keratin / Smoothening</h4>
+  <p>Say goodbye to frizz and hello to silk. Our treatments leave your hair sleek, smooth, and effortless to manage.</p>
+  <br>
+  <hr>
+  <br>
+  <!-- Skin Care -->
+  <h3>💆 Skin Care</h3>
+
+  <h4 id="face">Facials & Clean-ups</h3>
+  <p>True glow comes from care, not cover-up. Gentle cleansing, hydration, and relaxation leave your skin fresh and radiant.</p>
+
+  <h4 id="deTan">De-tan Treatments</h4>
+  <p>Don’t let the sun write your story. We gently remove tan and restore your natural, even tone.</p>
+
+  <h4 id="wax">Threading & Waxing</h4>
+  <p>Beauty is in the details. Smooth, precise, and hygienic services that keep your skin picture-perfect.</p>
+  <br>
+  <hr>
+  <br>
+
+  <!-- Relaxation -->
+  <h3>🧖 Relaxation</h3>
+
+  <h4 id="massage">Head, Neck & Shoulder Massage</h4>
+  <p>Stress hides in the places you carry the most – your head, neck, and shoulders. In just minutes, feel lighter, calmer, and ready to face the world again.</p>
+
+            </div>
+        </section>
+        <div class="btn-wrapper">
+            <div class="btn-box">
+                <div class="cont-box">
+                    <div class="btn-img"></div>
+                    <p>Glow Like You Mean It – <br>
+                    Reserve Your Spot!</p>
+                </div>
+                <div class="res-box">
+                    <button class="reserve-btn" id="formBtn">RESERVE NOW</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="overlay">
+    <div id="popup">
+      <button id="formcloseBtn">×</button>
+      <form id="form" action="https://formspree.io/f/xeozvrjz" method="POST" class="appointment-form">
+  <div class="form-cont">
+
+    <label>
+      Name <span style="color:red">*</span><br>
+      <input type="text" name="name" required>
+    </label>
+    <br>
+
+    <label>
+      Mobile No. <span style="color:red">*</span><br>
+      <input type="tel" name="mobile" required pattern="[0-9]{10}" placeholder="10-digit number">
+    </label>
+    <br>
+
+    <label>
+      Email <br>
+      <input type="email" name="email" placeholder="you@example.com">
+    </label>
+    <br>
+
+    <label>
+      Address <br>
+      <input type="text" name="address" placeholder="Your address">
+    </label>
+    <br>
+
+    <label>
+      Service <span style="color:red">*</span><br>
+      <select id="service" name="service" required>
+          <option value="" disabled selected hidden>Select a Service</option>
+        <optgroup label="Hair">
+          <option value="Haircut">Haircut (Men & Women)</option>
+          <option value="Hair Styling & Blow Dry">Hair Styling & Blow Dry</option>
+          <option value="Hair Colouring & Highlights">Hair Colouring & Highlights</option>
+          <option value="Hair Spa / Treatments">Hair Spa / Treatments</option>
+          <option value="Keratin / Smoothening">Keratin / Smoothening</option>
+        </optgroup>
+
+        <optgroup label="Skin Care">
+          <option value="Facials & Clean-ups">Facials & Clean-ups</option>
+          <option value="De-tan Treatments">De-tan Treatments</option>
+          <option value="Threading & Waxing">Threading & Waxing</option>
+        </optgroup>
+
+        <optgroup label="Massage">
+          <option value="Head Massage">Head Massage</option>
+          <option value="Neck & Shoulder Massage">Neck & Shoulder Massage</option>
+        </optgroup>
+      </select>
+    </label>
+    <br>
+
+    <button  class="submit-btn" type="submit">Submit</button>
+  </div>
+</form>
+    </div>
+  </div>
+  <div class="footer">
+      <div class="logo-box">
+          <div class="foot-logo"></div>
+  </div>
+  <div class="social-box">
+      <div class="mini-box" id="insta"><i class="fa-brands fa-instagram"></i></div>
+      <div class="mini-box" id="whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+      <div class="mini-box" id="facebook"><i class="fa-brands fa-facebook"></i></div>
+      <div class="mini-box" id="telegram"><i class="fa-brands fa-telegram"></i></div>
+  </div>
+  <div class="foot-contact">
+      <h2>Keep In Touch</h2>
+      <p><i class="fa-solid fa-phone"></i><a style="text-decoration:none; color:inherit;" href="tel:+91 63938 96609">&nbsp +91 63938 96609</a></p>
+      <p><i class="fa-regular fa-envelope"></i><a href="mailto:Salimansari23177@gmail.com" style="text-decoration:none; color:inherit;">&nbsp Salimansari23177@gmail.com
+</a></p>
+  </div>
+  <hr>
+  <div class="privacy-policy">
+      <h3>Privacy Policy</h3>
+      <p>At <strong>Salim Unisex Salon</strong>, we use your name, email, and phone from our appointment form to manage bookings and stay in touch. Your info stays private and is handled securely. For any questions or to remove your details, contact us</p>
+  </div>
+  <hr>
+  <div class="watermark">
+      <pre><strong>Salim Unisex Salon</strong> developed by - <strong>ArshCodes/</strong></pre>
+  </div>
+      </div>
+        <script src="services.js"></script>
+        <script src="script.js"></script>
+</body>
+</html>

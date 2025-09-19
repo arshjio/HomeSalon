@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+      -webkit-tap-highlight-color: transparent; /* Chrome, Safari, Android */
+
+}
+body{
+    background-color: #F1FAEE;
+}
+
+.nav-bar{
+    background-color:#2A313E;
+    height: 240px;
+    width: 90%;
+    margin: 5% auto;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+}
+.menu-btn{
+    font-size: 90px;
+    margin-left: 45%;
+    background-color: #2A313E;
+    cursor: pointer;
+}
+
+#menu-icon{
+    color: white;
+    cursor: pointer;
+}
+
+.logo{
+    background-image: url('salim-logo.png');
+    background-size: cover;
+    height: 190px;
+    width: 280px;
+    margin-left: 40px;
+}
+
+/*sidebar*/
+
+.side-bar {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 1000;
+  background: #2A313E;
+  color: black;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: none; /* hidden initially */
+}
+
+.side-bar.open {
+  display: block; /* show when open class added */
+}
+
+.menu-list{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu-list li {
+  padding: 0;
+  margin: 0;
+  color: white;
+  cursor: pointer;
+  list-style: none;
+  font-size: 30px;
+  margin-left: 7%;
+  margin-bottom: 5%;
+}
+
+.close-btn{
+    color: white;
+    font-size: 50px;
+    font-weight: 400;
+    margin-left: 90%;
+    margin-bottom: 5%;
+    margin-top: 5%;
+    display: inline-block;
+    cursor: pointer;
+}
+.reserve-now{
+    color: whitesmoke;
+    font-size: 35px;
+    font-weight: 400;
+    margin-top: 100%;
+    margin-left: 7%;
+    display: inline-block;
+    cursor: pointer;
+}
+.social{
+    margin-left: 7%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    display: flex;
+    align-items: center;
+    color: whitesmoke;
+    font-size: 70px;
+    cursor: pointer;
+}
+
+.fb{
+    margin-right: 5%;
+    margin-left: 1%;
+}
+
+/*reserve now btn*/
+.btn-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10%;
+    margin-top: 10%;
+}
+
+.btn-box{
+    height: 200px;
+    width: 500px;
+    border: 5px solid #C89BA2;
+    border-radius: 20px;
+}
+
+.cont-box{
+    display: flex;
+    justify-content: start;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.cont-box p{
+    margin-left: 170px;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.btn-img{
+    background-image: url('btn1.png');
+    background-size: cover;
+    border-radius: 18px;
+    height:150px;
+    width:150px;
+    cursor: pointer;
+    position: absolute;
+}
+.btn-img:hover{
+    background-image: url('btn2.png');
+    background-size: cover;
+    border-radius: 18px;
+    height:150px;
+    width:150px;
+    transition: 0.5s ease;
+    position: absolute;
+}
+
+.res-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reserve-btn{
+    font-size: 22px;
+    font-weight: 750;
+    margin-top: 90px;
+    margin-left: 50px;
+    position: absolute;
+    border: 2.5px solid black;
+    border-radius: 16px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #F1FAEE;C89BA2
+    color: black;
+}
+
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+#popup {
+  background: #fff;
+  padding: 25px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  display: flex;
+  max-width: 600px;
+  max-height: 900px;
+  margin: 200px auto;
+  position: relative;
+}
+
+#formcloseBtn {
+  position: absolute;
+  top: 5px;
+  right: 25px;
+  border: none;
+  background: none;
+  font-size: 48px;
+  cursor: pointer;
+}
+
+#form{
+    height: 700px;
+    width: 450px;
+    padding-left: 25px;
+    padding-top: 25px;
+    text-align: start;
+    font-size: 33px;
+    border: 5px solid #2A313E;
+    font-weight: 800;
+}
+
+.form label ,input , select{
+    font-size: 30px;
+    margin-bottom: 25px;
+    margin-top: 15px;
+}
+
+.submit-btn{
+    font-size: 30px;
+    padding: 8px 8px;
+    border: 2.5px solid #171b2d;
+    border-radius: 16px;
+    font-weight: 430;
+    background-color: #A3BCF9;
+}
+
+.footer{
+    height: 90vh;
+    width: 100%;
+    background-color: #2A313F;
+    justify-content: center;
+}
+
+.logo-box{
+    padding-top: 10%;
+    padding-left: 2%;
+}
+
+.foot-logo{
+    background-image: url('salim-logo.png');
+    background-size: cover;
+    height: 350px;
+    width: 500px;
+}
+
+.social-box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 100%;
+    gap: 50px;
+    margin-top: 15%;
+}
+
+.mini-box{
+    border: 1.5px solid whitesmoke;
+    border-radius: 12px;
+    height: 140px;
+    width: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    color: whitesmoke;
+}
+
+.foot-contact{
+    color: white;
+    margin-left: 5%;
+    margin-top: 15%;
+    font-size: 45px;
+    margin-bottom: 8%;
+}
+
+.foot-contact p{
+    margin-top: 35px;
+    margin-bottom: 35px;
+    font-size: 35px;
+}
+
+.privacy-policy{
+    color: white;
+    font-size: 22px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    padding-left: 2%;
+    padding-right: 1%;
+}
+
+.privacy-policy h3{
+    margin-bottom: 3%;
+    text-align: center;
+    padding: 0;
+    font-size: 28px;
+}
+
+.watermark{
+    font-size: 30px;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.watermark pre{
+    margin-top: 10%;
+}

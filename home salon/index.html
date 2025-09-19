@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>home salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="nav-bar">
+        <div class="logo"></div>
+        <div class="menu-btn"><i id="menu-icon" class="fa-solid fa-ellipsis"></i></div>
+        </div>
+        <div class="side-bar">         
+            <span id="closeBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></span>
+            <ul class="menu-list">
+            <li id="home">Home</li>
+            <li id="about">About Us</li>
+            <li id="services">Services</li>
+            <li id="contact">Contact Us</li>
+            </ul>
+            <span id="reserveNow" class="reserve-now">Reserve Now >> </span>
+            <div class="social">
+                <i id="fbLogo" class=" fb fa-brands fa-square-facebook"></i>
+                <i id="instaLogo" class=" insta fa-brands fa-square-instagram"></i>
+            </div>      
+        </div>
+        <div class="box-container">
+            <div class="box1 box">
+                <div class="text">
+                    <p>Command the room with precision cuts, powerful fades, and styles crafted for the modern gentleman. Every detail tailored to reflect strength, confidence, and unmistakable class.</p>
+                </div>
+            </div>
+            <div class="box2 box">
+                <div class="text">
+                    <p>Glowing, flawless, and radiant — because your skin deserves the luxury of perfect care. Indulge in treatments that refresh, rejuvenate, and reveal your natural elegance.</p>
+                </div>
+            </div>
+            <div class="box3 box">
+                <div class="text">
+                    <p>Relax. Refresh. Rejuvenate. An indulgent escape designed to recharge your body and renew your spirit.</p>
+                </div>
+            </div>
+        </div>
+        <div class="btn-wrapper">
+            <div class="btn-box">
+                <div class="cont-box">
+                    <div class="btn-img"></div>
+                    <p>Glow Like You Mean It – <br>
+                    Reserve Your Spot!</p>
+                </div>
+                <div class="res-box">
+                    <button class="reserve-btn" id="formBtn">RESERVE NOW</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="overlay">
+    <div id="popup">
+      <button id="formcloseBtn">×</button>
+      <form id="form" action="https://formspree.io/f/xandzowg" method="POST" class="appointment-form">
+  <div class="form-cont">
+
+    <label>
+      Name <span style="color:red">*</span><br>
+      <input type="text" name="name" required>
+    </label>
+    <br>
+
+    <label>
+      Mobile No. <span style="color:red">*</span><br>
+      <input type="tel" name="mobile" required pattern="[0-9]{10}" placeholder="10-digit number">
+    </label>
+    <br>
+
+    <label>
+      Email <br>
+      <input type="email" name="email" placeholder="you@example.com">
+    </label>
+    <br>
+
+    <label>
+      Address <br>
+      <input type="text" name="address" placeholder="Your address">
+    </label>
+    <br>
+
+    <label>
+      Service <span style="color:red">*</span><br>
+      <select id="service" name="service" required>
+          <option value="" disabled selected hidden>Select a Service</option>
+        <optgroup label="Hair">
+          <option value="Haircut">Haircut (Men & Women)</option>
+          <option value="Hair Styling & Blow Dry">Hair Styling & Blow Dry</option>
+          <option value="Hair Colouring & Highlights">Hair Colouring & Highlights</option>
+          <option value="Hair Spa / Treatments">Hair Spa / Treatments</option>
+          <option value="Keratin / Smoothening">Keratin / Smoothening</option>
+        </optgroup>
+
+        <optgroup label="Skin Care">
+          <option value="Facials & Clean-ups">Facials & Clean-ups</option>
+          <option value="De-tan Treatments">De-tan Treatments</option>
+          <option value="Threading & Waxing">Threading & Waxing</option>
+        </optgroup>
+
+        <optgroup label="Massage">
+          <option value="Head Massage">Head Massage</option>
+          <option value="Neck & Shoulder Massage">Neck & Shoulder Massage</option>
+        </optgroup>
+      </select>
+    </label>
+    <br>
+
+    <button  class="submit-btn" type="submit">Submit</button>
+  </div>
+</form>
+    </div>
+  </div>
+  <div class="footer">
+      <div class="logo-box">
+          <div class="foot-logo"></div>
+  </div>
+  <div class="social-box">
+      <div class="mini-box" id="insta"><i class="fa-brands fa-instagram"></i></div>
+      <div class="mini-box" id="whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+      <div class="mini-box" id="facebook"><i class="fa-brands fa-facebook"></i></div>
+      <div class="mini-box" id="telegram"><i class="fa-brands fa-telegram"></i></div>
+  </div>
+  <div class="foot-contact">
+      <h2>Keep In Touch</h2>
+      <p><i class="fa-solid fa-phone"></i><a style="text-decoration:none; color:inherit;" href="tel:+91 63938 96609">&nbsp +91 63938 96609</a></p>
+      <p><i class="fa-regular fa-envelope"></i><a href="mailto:Salimansari23177@gmail.com" style="text-decoration:none; color:inherit;">&nbsp Salimansari23177@gmail.com
+</a></p>
+  </div>
+  <hr>
+  <div class="privacy-policy">
+      <h3>Privacy Policy</h3>
+      <p>At <strong>Salim Unisex Salon</strong>, we use your name, email, and phone from our appointment form to manage bookings and stay in touch. Your info stays private and is handled securely. For any questions or to remove your details, contact us</p>
+  </div>
+  <hr>
+  <div class="watermark">
+      <pre><strong>Salim Unisex Salon</strong> developed by - <strong>ArshCodes/</strong></pre>
+  </div>
+      </div>
+        <script src="script.js"></script>
+</body>
+</html>
