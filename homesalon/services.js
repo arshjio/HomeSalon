@@ -1,3 +1,22 @@
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      if (el.tagName === "IMG") {
+        el.src = el.dataset.src;
+      } else {
+        el.style.backgroundImage = `url(${el.dataset.bg})`;
+      }
+      el.classList.add("loaded");
+      observer.unobserve(el);
+    }
+  });
+});
+
+document.querySelectorAll(".lazy, .lazy-bg").forEach(el => observer.observe(el));
+
+
+
 const box1 = document.getElementById("box1");
 const box2 = document.getElementById("box2");
 const box3 = document.getElementById("box3");
